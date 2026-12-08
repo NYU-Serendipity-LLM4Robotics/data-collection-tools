@@ -11,9 +11,9 @@ args = parser.parse_args()
 if args.seconds <= 0:
     parser.error("--seconds must be positive")
 
-folder = Path.home() / "lab_scans"
+folder = Path.home() / "point_cloud_recordings"
 folder.mkdir(exist_ok=True)
-path = folder / datetime.now().strftime("lab_scan_%Y%m%d_%H%M%S_%f.bag")
+path = folder / datetime.now().strftime("point_cloud_recording_%Y%m%d_%H%M%S_%f.bag")
 
 pipeline = rs.pipeline()
 config = rs.config()
